@@ -83,24 +83,7 @@ These are the results from the current notebook run and test split. They may cha
 What I Found
 In this run, Random Forest performed better than Logistic Regression and Decision Tree based on test accuracy. Its classification report also shows a class 1 F1-score of 0.84.
 
-I also checked feature importance from the trained Random Forest model to see which of the selected input features contributed most to its predictions. The feature-importance chart is available in the notebook.
-How to Run the Project
-The notebook was developed in Databricks. To run it locally:
-1. Clone or download this repository.
-2. Install the libraries listed in requirements.txt.
-3. Open the notebook using Jupyter Notebook or JupyterLab.
-4. Update the CSV file path in the first data-loading cell to the location of the dataset on your computer.
-5. Run the notebook cells in order.
-For example, if the CSV is inside a dataset folder, the loading line can be changed to:
-df = pd.read_csv("dataset/landslide_modelling_dataset_12409.csv")
-Repository Files
-Landslide_Susceptibility_Prediction/
-│
-├── Landslide_Susceptibility_Prediction.ipynb
-├── landslide_modelling_dataset_12409.csv
-├── README.md
-└── requirements.txt
-The CSV filename above should match the actual filename uploaded to this repository.
+I also checked feature importance from the trained Random Forest model to see which of the selected input features contributed most to its prediction
 Conclusion
 Through this project, I worked on a complete supervised classification workflow, from understanding the dataset and selecting features to training models and evaluating their results.
 
